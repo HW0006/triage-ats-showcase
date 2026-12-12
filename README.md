@@ -20,11 +20,11 @@ An applicant tracking system (ATS), the software companies use to collect and sc
 
 ## Watch it run / 看它實際運作
 
-[![Triage ranking sample resumes with a reason for each rank, then searching them](images/demo.gif)](https://drive.google.com/file/d/1E5gd8b4Cdxld3B4WyxfjV3K5flN3EzHS/view)
+[![Triage ranking sample resumes with a reason for each rank, then searching them](images/demo.gif)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view)
 
-**[▶ Watch the demo (0:31)](https://drive.google.com/file/d/1E5gd8b4Cdxld3B4WyxfjV3K5flN3EzHS/view)**: Triage ranks 9 sample resumes for a job, shows why each person got their score, and searches every resume in English and Chinese. All candidates in the demo are fictional. Recorded December 10, 2026.
+**[▶ Watch the demo (0:31)](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view)**: Triage ranks 9 sample resumes for a job, shows why each person got their score, and searches every resume in English and Chinese. All candidates in the demo are fictional. Recorded December 10, 2026.
 
-**[▶ 觀看示範影片（0:31）](https://drive.google.com/file/d/1E5gd8b4Cdxld3B4WyxfjV3K5flN3EzHS/view)**：Triage 為一個職缺排序 9 份範例履歷、說明每個人的分數理由，並用中英文搜尋所有履歷。影片中的應徵者都是虛構的。2026 年 12 月 10 日錄製。
+**[▶ 觀看示範影片（0:31）](https://drive.google.com/file/d/19qalNSTP625iqxhaDXx6KbR9LV-iI1FB/view)**：Triage 為一個職缺排序 9 份範例履歷、說明每個人的分數理由，並用中英文搜尋所有履歷。影片中的應徵者都是虛構的。2026 年 12 月 10 日錄製。
 
 ## The six layers, as a hospital / 六層，用醫院來比喻
 
